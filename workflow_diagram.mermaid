@@ -1,0 +1,26 @@
+graph TD
+    A[You: Discuss Tasks with Claude] --> B{Mention Adding to Notion?}
+    B -->|Yes| C[Claude: Identifies Project & Tasks]
+    B -->|No| A
+    
+    C --> D[Claude: Confirms Project & Task List]
+    D --> E{You Confirm?}
+    
+    E -->|Yes| F[Skill: Check if Project Page Exists]
+    E -->|No| A
+    
+    F --> G{Page Exists?}
+    G -->|Yes| H[Use Existing Page]
+    G -->|No| I[Create New Project Page]
+    
+    H --> J[Add Tasks with Hierarchy]
+    I --> J
+    
+    J --> K[✅ Tasks Added to Notion]
+    K --> L[Claude: Reports Success]
+    
+    style A fill:#e1f5ff
+    style K fill:#d4edda
+    style L fill:#d4edda
+    style F fill:#fff3cd
+    style I fill:#f8d7da
